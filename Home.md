@@ -2,6 +2,7 @@ Title : Regulations on Drone in Korea
 
 Sub Title : Act on Promotion of Drone Utilization and Establishment of Foundation
 
+The purpose of this Act is to promote the development of the drone industry and to contribute to the development of the national economy through the promotion of the drone industry by stipulating matters concerning the promotion and the development of the national economy.
 * You cannot fly higher than 150 meters (492 feet)
 * You cannot fly within 5.5km of airfields or in areas where aircraft are operating
 * You must fly during daylight hours and only fly in good weather conditions
